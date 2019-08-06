@@ -31,3 +31,13 @@ Lab 4. Making stuff interactive
 [Introduction](pdfs/Day1IntroductionToNeuralNets.pdf)
 
 [The Bitter Lesson](pdfs/Day1bBitterLesson.pdf)
+
+## Links
+
+(https://stackabuse.com/image-classification-with-transfer-learning-and-pytorch/)
+
+(https://librosa.github.io/librosa/generated/librosa.feature.melspectrogram.html)
+
+(http://www.speech.cs.cmu.edu/15-492/slides/03_mfcc.pdf)
+
+(https://www.kaggle.com/ybonde/log-spectrogram-and-mfcc-filter-bank-example)
