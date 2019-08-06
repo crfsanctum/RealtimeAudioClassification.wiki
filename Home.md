@@ -34,10 +34,10 @@ Lab 4. Making stuff interactive
 
 ## Links
 
-(https://stackabuse.com/image-classification-with-transfer-learning-and-pytorch/)
+[Transfer Learning and PyTorch](https://stackabuse.com/image-classification-with-transfer-learning-and-pytorch/)
 
-(https://librosa.github.io/librosa/generated/librosa.feature.melspectrogram.html)
+[Mel Librosa](https://librosa.github.io/librosa/generated/librosa.feature.melspectrogram.html)
 
-(http://www.speech.cs.cmu.edu/15-492/slides/03_mfcc.pdf)
+[Mel Theory](http://www.speech.cs.cmu.edu/15-492/slides/03_mfcc.pdf)
 
-(https://www.kaggle.com/ybonde/log-spectrogram-and-mfcc-filter-bank-example)
+[Mel Example](https://www.kaggle.com/ybonde/log-spectrogram-and-mfcc-filter-bank-example)
