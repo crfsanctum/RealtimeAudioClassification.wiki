@@ -12,6 +12,8 @@ The program will warn you if it will overwrite any files you have. One basic way
 XXXX:01_Spectrum Generation xxxx$ mv Standard.SpecVar WendyStandard.SpecVar
 ````
 
+Git should update the files in the repository but leave your own files alone unless they have the same name as files that are in the repository.
+
 ## Install IPY Widgets
 
 To enable the pulldown menus for the new .ipynb files, install [ipy widgets](https://ipywidgets.readthedocs.io/en/latest/user_install.html):
@@ -38,7 +40,7 @@ As with Cats Vs. Dogs, the process for performing classification is:
 
 ### Organizing Data
 
-The UrbanSound dataset comes with most of the data in a folder called 'data'. To see the same notebook code that we used in Cats Vs Dogs, the folders in 'UrbanSound/data' need to be moved up a level so that the directory tree structure looks like this:
+The UrbanSound dataset comes with most of the data in a folder called `data`. To see the same notebook code that we used in Cats Vs Dogs, the folders in `UrbanSound/data` need to be moved up a level so that the directory tree structure looks like this:
 
 ``` shell
 .
@@ -82,10 +84,5 @@ As promised, this version of the Inference functions provides more details on ho
 
 ## Train a NN with the Stanford Sounds Dataset
 
-Try this again with the Stanford Sounds Dataset! Also, feel free to pad the sounds from that dataset with other sounds from [Freesound](https://datasets.freesound.org/fsd/). 
+Try this again with the [Stanford Sounds Dataset](https://github.com/FAR-Lab/StanfordSoundDataset/)! Also, feel free to pad the sounds from that dataset with other sounds from [Freesound](https://datasets.freesound.org/fsd/). 
  
-[Converting CSV labelled dataset to folders](Converting-CSV-datasets-into-folders)
-
-[Sharing/Exporting your model](Sharing-your-results)
-
-[Making a Audio Dataset from a Video Dataset](Making-audio-dataset-from-a-video-dataset)
