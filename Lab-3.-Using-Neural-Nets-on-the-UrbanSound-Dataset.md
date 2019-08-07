@@ -1,9 +1,9 @@
 ## The UrbanSound dataset
 
-For this lab, we're repeating the process we used for Cats vs. Dogs. but using the [UrbanSound Dataset](https://urbansounddataset.weebly.com]. If you would like, you will have the option of retraining the whole network instead of just the last layer; this will take a longer time.
+For this lab, we're repeating the process we used for Cats vs. Dogs. but using the [UrbanSound Dataset](https://urbansounddataset.weebly.com). If you would like, you will have the option of retraining the whole network instead of just the last layer; this will take a longer time.
 
 ### The Data
-The [UrbanSound Dataset](https://urbansounddataset.weebly.com] contains 1302 labeled sound recordings of sound events from 10 classes: air_conditioner, car_horn, children_playing, dog_bark, drilling, enginge_idling, gun_shot, jackhammer, siren, and street_music. The audio codec, sampling rate, bit depth, and number of channels are the same as those of the original file uploaded to Freesound (and hence may vary from file to file).
+The [UrbanSound Dataset](https://urbansounddataset.weebly.com) contains 1302 labeled sound recordings of sound events from 10 classes: air_conditioner, car_horn, children_playing, dog_bark, drilling, enginge_idling, gun_shot, jackhammer, siren, and street_music. The audio codec, sampling rate, bit depth, and number of channels are the same as those of the original file uploaded to Freesound (and hence may vary from file to file).
 
 Take a little time to look at the number of files, and look at some of the files. 
 
@@ -11,7 +11,7 @@ Take a little time to look at the number of files, and look at some of the files
 
 As with Cats Vs. Dogs, the process for performing classification is:
 
-Organizing Data -> Generating Spectrums -> Training the Neural Network -> Running the Neural Net. 
+[Organizing Data](#organizing-data) -> [Generating Spectrums](#generating-spectrums) -> [Training the Neural Network](#training-the-neural-network) -> [Running the Neural Net](#running-the-neural-net-inference). 
 
 
 ### Organizing Data
@@ -67,4 +67,3 @@ Try this again with the Stanford Sounds Dataset! Also, feel free to pad the soun
 [Sharing/Exporting your model](Sharing-your-results)
 
 [Making a Audio Dataset from a Video Dataset](Making-audio-dataset-from-a-video-dataset)
-
