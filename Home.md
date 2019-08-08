@@ -32,6 +32,9 @@ In this workshop, we will teach you how to design audio classifiers using neural
 
 [The Bitter Lesson](pdfs/Day1bBitterLesson.pdf)
 
+
+[The UrbanSound Dataset](Day2bUrbanSoundsDataset.pdf)
+
 ## Links
 
 [Transfer Learning and PyTorch](https://stackabuse.com/image-classification-with-transfer-learning-and-pytorch/)
@@ -41,3 +44,4 @@ In this workshop, we will teach you how to design audio classifiers using neural
 [Mel Theory](http://www.speech.cs.cmu.edu/15-492/slides/03_mfcc.pdf)
 
 [Mel Example](https://www.kaggle.com/ybonde/log-spectrogram-and-mfcc-filter-bank-example)
+
